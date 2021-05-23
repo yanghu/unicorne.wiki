@@ -54,7 +54,7 @@ Connect the keyboard to the computer and flash it following QMK's
 [guide](https://docs.qmk.fm/#/newbs_flashing). To get the board into bootloader
 mode, long press the reset switch. (Should press it for 3-5 seconds)
 
-![switch](pics/switch.png)
+[[pics/switch.png | width=500]]
 
 Once flahed, the keyboard should boot with a music from the buzzer. The
 backlight should glow blue as well.
@@ -82,9 +82,9 @@ all columns are defined on row3. I observed weird behavior when testing row3
 using the test points. You can instead directly short the pads on the bottom
 side for row3, see the last picture below.
 
-![test point](pics/tp.png)
-![use test poing](pics/tp-use.png)
-![directly short pad](pics/tp-pad.png)
+[[pics/tp.png | width=500]]
+[[pics/tp-use.png | width=500]]
+[[pics/tp-pad.png | width=500]]
 
 ## Soldering 
 
@@ -94,7 +94,7 @@ Solder the hotswap sockets to the bottom side of the board. First put the
 socket in place, make sure you put it in the right orientation: the socket
 should not blocking the center hole. 
 
-![socket should not block the hole](pics/socket.png)
+[[pics/socket.png | width=500]]
 
 I find it easier to keep the socket in place, by sticking the solder tip to the
 cavity of the socket pin and heat it/feed solder. After solder melts, use the
@@ -110,12 +110,12 @@ keyboard is facing you.
 Make sure the insert the pins all the way in. With this height, the OLED screen
 sits flush to the top of plate. 
 
-![oled](pics/oled-height.png)
+[[pics/oled-height.png | width=500]]
 
 Once soldered, connect the board to computer and you should see QMK logo on the
 screen if things are properly working.
 
-![oled](pics/oled.png)
+[[pics/oled.png | width=500]]
 
 ### Encoder(optional)
 
