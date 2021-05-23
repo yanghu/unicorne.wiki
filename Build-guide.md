@@ -168,8 +168,8 @@ won't be albe to reach the screw holes afterwards.
 
 If you're not using OLED, you can create a solid cover with no cutout.
 
-[[pics/cover.png | height=150]]
-[[pics/cover-back.png | height=200]]
+[[pics/cover.png | width=50]]
+[[pics/cover-back.png | width=300]]
 
 ### Insert top plate into PCB
 
@@ -201,7 +201,7 @@ You can flash your customized firmware. To enter bootloader, you can either long
 press the reset switch, or press `Lower` + `Raise` + `N` with the default
 keymap.
 
-[[reset.png | width=500]]
+[[pics/reset.png | width=500]]
 
 If you created your own custom keymap, remember the key for the `RESET` keycode
 which can send you to bootloader.
