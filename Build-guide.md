@@ -23,11 +23,12 @@ If you got the kit, you only need the following parts
 
 ### Optional
 
-| Item                | Count | Remark                                  |
-|---------------------|-------|-----------------------------------------|
+| Item                | Count | Remark                                                                                          |
+|---------------------|-------|-------------------------------------------------------------------------------------------------|
 | OLED module         | 1     | Same model used on Crkbd. [boardsource](https://boardsource.xyz/store/5eca406de7e0515b382b5532) |
-| 4x1 pin male header | 1     | Usually included with OLED module       |
-| EC11 Encoders       | 0-2   | Optional. Support maximum two encoders. |
+| OLED cover          | 1     | 3D printed version included in the kit.
+| 4x1 pin male header | 1     | Usually included with OLED module                                                               |
+| EC11 Encoders       | 0-2   | Optional. Support maximum two encoders.                                                         |
 
 ### Some notes and recommended links.
 
